@@ -1,4 +1,4 @@
-FROM ruby:2.3.7-stretch
+FROM ruby:2.6.8-stretch
 
 RUN apt-get update && \
     apt-get install -y curl software-properties-common && \
