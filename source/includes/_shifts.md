@@ -545,7 +545,7 @@ The created shift will either be open if `endTime` is `null` or finished if an `
  
  Method | URL |
 ------ | ---|
-POST   | /v2/policy/ | 
+POST   | /v2/shift/ | 
 
  <table>
     <thead>
@@ -616,7 +616,7 @@ Updates a created shift with an end time.
  
  Method | URL |
 ------ | ---|
-PUT   | /v2/policy/\<id\> | 
+PUT   | /v2/shift/\<id\> | 
 
  <table>
     <thead>
