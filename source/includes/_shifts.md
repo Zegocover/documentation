@@ -545,7 +545,7 @@ The created shift will either be open if `endTime` is `null` or finished if an `
  
  Method | URL |
 ------ | ---|
-POST   | /v2/policy/ | 
+POST   | /v2/shift/ | 
 
  <table>
     <thead>
@@ -616,7 +616,7 @@ Updates a created shift with an end time.
  
  Method | URL |
 ------ | ---|
-PUT   | /v2/policy/\<id\> | 
+PUT   | /v2/shift/\<id\> | 
 
  <table>
     <thead>
@@ -644,6 +644,6 @@ PUT   | /v2/policy/\<id\> |
 
 Status | Response |
 ------ | ---------|
-201 | ``` {"endTime": "2018-12-14T14:00:00+00:00"} ```
+200 | ``` {"endTime": "2018-12-14T14:00:00+00:00"} ```
 400 | ```{ "status": "NOK", "error":"INVALID_DATA", "message": "Invalid data format", "detail":  { "endTime ": "The maximum allowable shifts length is 14:00:00."} }```
 401 | ```{ "status": "NOK", "error":"INVALID_KEY", "detail": "Invalid API key" }```
