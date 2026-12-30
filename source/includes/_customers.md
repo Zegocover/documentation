@@ -53,10 +53,10 @@ Supply a `customerNumber` **OR** `workProviderUserId` and receive status informa
 
 Method | URL |
 ------ | ----|
-GET | v1/status/?customerNumber=<A-Z0-9: customerNumber>
-GET | v1/status/?workProviderUserId=<str: workProviderUserId>
-[Deprecated] GET | v1/status/?policyId=<A-Z0-9: policyId>
-[Deprecated] GET | v1/status/?driverId=<str: driverId>
+GET | v1/user/status/?customerNumber=<A-Z0-9: customerNumber>
+GET | v1/user/status/?workProviderUserId=<str: workProviderUserId>
+[Deprecated] GET | v1/user/status/?policyId=<A-Z0-9: policyId>
+[Deprecated] GET | v1/user/status/?driverId=<str: driverId>
 
 
 ### Response

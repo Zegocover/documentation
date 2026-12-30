@@ -644,6 +644,6 @@ PUT   | /v2/shift/\<id\> |
 
 Status | Response |
 ------ | ---------|
-201 | ``` {"endTime": "2018-12-14T14:00:00+00:00"} ```
+200 | ``` {"endTime": "2018-12-14T14:00:00+00:00"} ```
 400 | ```{ "status": "NOK", "error":"INVALID_DATA", "message": "Invalid data format", "detail":  { "endTime ": "The maximum allowable shifts length is 14:00:00."} }```
 401 | ```{ "status": "NOK", "error":"INVALID_KEY", "detail": "Invalid API key" }```
